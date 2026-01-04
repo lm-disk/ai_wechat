@@ -1,0 +1,50 @@
+{
+    "_comment_openai_api_key": "AI 接口的 API Key，需要自己申请 (支持 OpenAI, Kimi, DeepSeek 等)",
+    "openai_api_key": "sk-WnIebwFQu13GMpV5J259XXXXXXXXXXX这里要去自己申请",
+
+    "_comment_openai_base_url": "AI 接口的基础地址",
+    "openai_base_url": "https://api.moonshot.cn/v1",
+
+    "_comment_model_name": "使用的模型名称",
+    "model_name": "kimi-k2-turbo-preview",
+
+    "_comment_selected_persona": "选择的人设，对应 prompts.py 中的 key (如 girlfriend, boyfriend)",
+    "selected_persona": "girlfriend",
+
+    "_comment_listen_list": "需要自动回复的联系人列表 (备注名)",
+    "listen_list": [
+        "泠梦"
+    ],
+
+    "_comment_my_nickname": "你自己的昵称 (仅用于 Prompt 中告诉 AI 你是谁)",
+    "my_nickname": "YourNameHere",
+
+    "_comment_my_sender_aliases": "你在聊天记录中显示的发送者名字 (用于识别哪些消息是你发的，避免 AI 自言自语)",
+    "my_sender_aliases": [
+        "泠梦1",
+        "我"
+    ],
+
+    "debug": false,
+
+    "_comment_coordinates": "以下 *_abs 为校准后的绝对坐标，运行 main.py --calibrate 可自动生成，无需手动修改",
+    "drag_select_bottom_abs": {
+        "x": 1118,
+        "y": 783
+    },
+    "drag_select_top_abs": {
+        "x": 1119,
+        "y": 101
+    },
+    "input_area_click_abs": {
+        "x": 1118,
+        "y": 833
+    },
+
+    "_comment_reply_interval": "AI 回复前的模拟思考/打字延迟范围 (秒)",
+    "reply_interval_min": 2,
+    "reply_interval_max": 5,
+
+    "_comment_history_limit": "保留在内存中的历史对话轮数",
+    "history_limit": 10
+}
